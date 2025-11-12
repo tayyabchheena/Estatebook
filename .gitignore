@@ -1,14 +1,16 @@
+# dependencies
 node_modules/
+
+# Expo and React Native
 .expo/
+.expo-shared/
 dist/
-npm-debug.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
 web-build/
 
-# macOS
+# system files
 .DS_Store
+npm-debug.log
+yarn-error.log
+
+# environment files
+.env
